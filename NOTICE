@@ -1,0 +1,13 @@
+Habit Ladder for the web (iPhone, iPad and PC)
+Copyright 2026 Habit Ladder
+
+This app is based on the design, texts and colours of Habit Builder
+(https://github.com/ofalvai/HabitBuilder)
+Copyright 2021-2024 Olivér Falvai
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+Main changes made in December 2026:
+- Rewritten as a web app that works offline in a browser
+- New name and icon
+- Added habit plans and a weekly summary
+- No ads and no tracking
